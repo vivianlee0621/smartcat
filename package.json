@@ -1,0 +1,16 @@
+{
+  "name": "smartcat-server",
+  "version": "1.0.0",
+  "description": "SmartCat AI 办公助手 — TTS语音合成 + OCR识别 + 日历同步",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "node-edge-tts": "^1.2.10",
+    "tesseract.js": "^7.0.0"
+  }
+}
